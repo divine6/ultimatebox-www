@@ -1,0 +1,1023 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "products": "Products",
+    "solutions": "Solutions",
+    "cases": "Cases",
+    "partners": "Partners",
+    "about": "About Us",
+    "contact": "Contact Us"
+  },
+  "Footer": {
+    "cooperate": {
+      "title": "Cooperate with UltimateBox",
+      "subtitle": "New Energy New System",
+      "products": {
+        "title": "Products & Services",
+        "items": [
+          {"label": "UBOS IoT Platform", "href": "/product/iot"},
+          {"label": "UBESS Energy Storage Platform", "href": "/product/ubess"},
+          {"label": "UBEVC Charging Pile Management Platform", "href": "/solution/charging-pile"},
+          {"label": "Household HEMS", "href": "/product/hems"},
+          {"label": "C&I Energy Storage Operation Service", "href": "/product/c-and-i"}
+        ]
+      },
+      "solutions": {
+        "title": "Solutions",
+        "items": [
+          {"label": "Urban Dual Carbon Platform", "href": "/solution/double-carbon"},
+          {"label": "Virtual Power Plant VPP", "href": "/solution/vpp"},
+          {"label": "SMB Retail Energy Saving", "href": "/solution/smb"},
+          {"label": "Digital Twin", "href": "/solution/digital-twin"},
+          {"label": "IOC Smart Park", "href": "/solution/ioc"},
+          {"label": "Smart Fire Protection Platform", "href": "/solution/fire"},
+          {"label": "IoT Large-scale Integration", "href": "/solution/iot"},
+          {"label": "Energy Storage Cabinet EMS Replacement", "href": "/replace-ems"}
+        ]
+      },
+      "cases": {
+        "title": "Cases",
+        "items": [
+          {"label": "Simon - BLE Bluetooth Light Control", "href": "/case"},
+          {"label": "Tongji University - Smart Campus", "href": "/case/tongji"},
+          {"label": "Honeywell SMB Smart Energy Saving", "href": "/case"},
+          {"label": "Pudong Power Supply Demand Response", "href": "/case"},
+          {"label": "Zhongxiao Online - City-level Fire Platform", "href": "/case/ji-an-fire"},
+          {"label": "Shanghai Testing Center IOC", "href": "/case/test-center"},
+          {"label": "3D Visualization", "href": "/case"},
+          {"label": "More Cases", "href": "/case"}
+        ]
+      },
+      "about": {
+        "title": "About UltimateBox",
+        "items": [
+          {"label": "About Us", "href": "/about"},
+          {"label": "Cases", "href": "/case"},
+          {"label": "Lab", "href": "https://lab.ultimatebox.cn", "external": true},
+          {"label": "Company Address", "href": "https://surl.amap.com/1feocWZufQx", "external": true},
+          {"label": "UltimateBox WeChat", "type": "qrcode", "qrType": "wechat"},
+          {"label": "UltimateBox Official Account", "type": "qrcode", "qrType": "officialAccount"},
+          {"label": "UltimateBox Video Account", "type": "qrcode", "qrType": "video"}
+        ]
+      },
+      "contact": {
+        "phone": {"label": "Contact Phone (WeChat same)", "value": "17891962620"},
+        "email": {"label": "Business Cooperation", "value": "hi@highlands.ltd"},
+        "address": {"label": "Company Address", "value": "A304, Building 21, No. 2388 Chenhang Highway, Minhang District, Shanghai"}
+      },
+      "qrcodes": [
+        {
+          "type": "wechat",
+          "label": "UltimateBox Official WeChat",
+          "desc": "Scan to consult us",
+          "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/WeChat-QR.png"
+        },
+        {
+          "type": "officialAccount",
+          "label": "UltimateBox Official Account",
+          "desc": "Scan to learn news",
+          "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/gonghao.png"
+        },
+        {
+          "type": "video",
+          "label": "UltimateBox Video Account",
+          "desc": "Scan to watch videos",
+          "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/WeChatOfficialAccount-QR.png"
+        }
+      ]
+    },
+    "copyright": "Shanghai Hanlan Software Technology Co., Ltd. · Copyright © 2023 UltimateBox. All rights reserved."
+  },
+    "About": {
+      "Hero": {
+        "title": "Welcome to UltimateBox\nCo-creating Smart Scenarios"
+      },
+      "WhatWeDo": {
+        "title": "What We Do",
+        "desc1": "Solving difficulties in using IoT capabilities for enterprises through products and services. We help partners build excellent and practical products using our accumulated experience, technology, and rich cross-industry vision.",
+        "desc2": "We see that the main challenge in the IoT industry is the need to build more smart scenarios that meet user values. Fragmentation, high O&M costs, and long technology chains are the main obstacles hindering industry development.",
+        "desc3": "Therefore, we believe our mission lies in helping partners solve development dilemmas in the IoT field through the combination of products and services."
+      },
+      "Organization": {
+        "title": "Our Organization",
+        "desc": "UltimateBox's most important asset is our employees. We believe the basic definition of a 'good organization' is one that helps its members become better selves. To this end, we actively establish scientific working methods and principles in different fields, helping partners understand and inherit current best solutions, and constantly iterate and evolve our working methods guided by the 'experimental spirit' to jointly create a better working environment.",
+        "Values": {
+          "title": "Our Values Run Through Every Day of Work",
+          "items": [
+            {"title": "Engineer Culture", "desc": "Everything is oriented towards solving problems. We believe 'practice is the sole criterion for testing truth'. All our management means and methodologies aim to support frontline personnel."},
+            {"title": "Professional Drive", "desc": "'Professional methods' are our only weapon against helplessness and compromise in work. We iterate 'professional methods' in every product and project. We iterate DDD models suitable for China, explore the value of agile development, advocate lean product concepts, and establish our 'professional methods'."},
+            {"title": "Open Source Spirit", "desc": "We believe that an open source community with reasonable open source protocols can benefit industry development in the long run and hone our skills. To this end, we actively explore commercial models for open source in China and are always ready to contribute our strength to the community."},
+            {"title": "Loyal to User Value", "desc": "We persist in being oriented by user value, helping us eliminate various noises in product and project delivery, allowing each of our members to have clear decision-making bases. We believe long-termism can help all cooperating parties achieve success."}
+          ]
+        }
+      },
+      "History": {
+        "title": "Development Path",
+        "desc1": "UltimateBox (Shanghai Hanlan Software Technology Co., Ltd.) was established in Shanghai in 2017.",
+        "desc2": "The team focuses on the IoT field, providing products and technical services around the IoT industry.",
+        "items": [
+           {"year": "2025", "events": ["UBESS Energy Storage Cloud Platform, managing projects covering 5 continents, 23 countries, 500+ sites, providing O&M & operation capability improvement"]},
+           {"year": "2024", "events": ["Delivered the first integrated energy custody project, providing technical empowerment for energy custody", "UBEVC Charging Pile Management Platform business expanded to Hong Kong, India, Europe, USA, assisting domestic pile enterprises in global business", "UltimateBox HEMS assists domestic household storage manufacturers in achieving whole-house power distribution in North America, Europe, South Africa, etc.", "UBESS Energy Storage Cloud Platform, globalized, managing C&I power stations exceeding GWh"]},
+           {"year": "2023", "events": ["Released UltimateBox C&I EMS hardware product", "UBESS Energy Storage Cloud Platform, globalized, managing C&I power stations exceeding 200MWh", "Delivered global household energy storage cloud platform", "Released UltimateBox household HEMS hardware product", "Delivered optical storage and charging demonstration energy station", "Delivered construction site zero-power solution station"]},
+           {"year": "2022", "events": ["Released UBEVC Charging Pile Management Platform", "Delivered SMB energy saving solution, providing mature energy saving strategy management tools for EMCo", "Released UBESS Energy Storage Cloud Platform"]},
+           {"year": "2021", "events": ["Released 'UltimateBox IoT Platform - SaaS 1.0 Version'", "Delivered the first national-level smart laboratory", "Delivered the first VPP virtual power grid", "Released 'CIM Digital Twin Component'", "Released 'IoT Computing Power Optimization Component'", "Delivered the first city-level dual carbon platform"]},
+           {"year": "2020", "events": ["'UltimateBox IoT Platform' single project exceeded 500,000 device points", "Delivered the first city-level fire protection platform", "Delivered the first building operation & maintenance platform", "Delivered the first decentralized lighting control system", "Device library exceeds 1000 brands", "Delivered the first IOC system"]},
+           {"year": "2019", "events": ["Delivered the first city-level smart chemical park", "Delivered the first new energy control center", "Released 'Smart Campus Solution'", "Released 'UltimateBox O&M Platform'", "Delivered the first smart IDC computer room"]},
+           {"year": "2018", "events": ["Released 'UltimateBox Access Middleware'", "Delivered the first smart park", "Released 'UltimateBox IoT Platform'", "Released 'Digital Twin Solution'", "Released 'Smart Elderly Care Solution'"]}
+        ]
+      },
+      "JoinUs": {
+        "title": "Join Us",
+        "desc": "Similar values at UltimateBox bring us together. If you have read the above content and feel enthusiastic about what we are doing, we look forward to communicating with you in person.",
+        "action": "Contact Now"
+      },
+      "Contact": {
+        "title": "Cooperate with UltimateBox",
+        "subtitle": "New Energy New System",
+        "Phone": {"label": "Contact Phone (WeChat same)", "value": "17891962620"},
+        "Email": {"label": "Business Cooperation", "value": "hi@highlands.ltd"},
+        "Address": {"label": "Company Address", "value": "A304, Building 21, No. 2388 Chenhang Highway, Minhang District, Shanghai"},
+        "WeChat": {"label": "UltimateBox Official WeChat", "desc": "Scan to consult us"},
+        "OfficialAccount": {"label": "UltimateBox Official Account", "desc": "Scan to learn news"},
+        "Video": {"label": "UltimateBox Video Account", "desc": "Scan to watch videos"}
+      }
+    },
+  "Common": {
+    "more": "Learn More",
+    "language": "Language",
+    "close": "Close",
+    "cooperate": "Cooperate with UltimateBox",
+    "cooperateDesc": "We create excellent IoT products together with you",
+    "address": "Room A304, Building 21, No. 2388 Chenhang Road, Minhang District, Shanghai"
+  },
+  "Home": {
+    "Hero": {
+      "slide1": {
+        "title": "UBESS Energy Storage Cloud Platform",
+        "desc": "Energy storage operation and management tools.\nBuilding a cloud brain for customer energy assets, establishing cloud-edge collaboration capabilities, improving revenue and reducing accident rates through excellent operation and maintenance strategies."
+      },
+      "slide2": {
+        "title": "Household HEMS",
+        "desc": "Creating smart scenarios for home energy use, effectively reducing energy costs and providing strategic support for various extreme scenarios.\nProviding European spot power data, supporting power trading, and responding to energy bills such as 14.a."
+      },
+      "slide3": {
+        "title": "C&I Energy Storage Operation Service",
+        "desc": "Worry-free custody, high returns, fast payback, long life.\nSmart management helps partners improve the return on investment of energy storage."
+      }
+    },
+    "Industry": {
+      "title": "UltimateBox Products",
+      "desc": "We provide technical empowerment for energy enterprises through software and hardware products, assisting in their technical growth and overseas business.",
+      "items": {
+        "ubess": "UBESS Cloud Platform",
+        "hems": "Household HEMS",
+        "operation": "C&I Energy Storage\nOperation Service",
+        "charging": "UBEVC Charging Pile\nManagement Platform",
+        "iot": "UBOS IoT Platform"
+      },
+      "miniItems": {
+        "vpp": "VPP Virtual Power Plant",
+        "integration": "IoT Large-scale Integration",
+        "carbon": "Urban Dual Carbon Platform",
+        "digitalTwin": "Digital Twin",
+        "smb": "SMB Sales Energy Saving",
+        "ioc": "IOC Smart Park"
+      }
+    },
+    "Product": {
+      "title": "Products & Services",
+      "subtitle": "｜ UBESS Cloud Platform",
+      "desc": "Building a cloud brain for customer storage assets, establishing cloud-edge collaboration, improving yield and reducing accident rates through operation strategies.",
+      "features": {
+        "access": "Cross-brand Access",
+        "iot": "IoT Base",
+        "ops": "O&M Operations",
+        "algo": "Smart Algorithms"
+      },
+      "UBESS": {
+         "Hero": {
+             "title": "UBESS Cloud Platform",
+             "desc1": "UltimateBox builds a cloud brain for customer storage assets, establishing cloud-edge collaboration capabilities, improving yield and reducing accident rates through operation strategies, and helping customers accumulate unique business strategies to build long-term competitive barriers.",
+             "desc2": "Beyond standard products, UltimateBox provides technical support for incremental revenue based on scheduling algorithms, operational models, and VPP through long-term co-creation services."
+         },
+         "Intro": {
+             "title": "What is UBESS Cloud Platform",
+             "desc": "The 'Brain' of energy storage assets in the Energy Internet. This is the unified asset management tool you need to connect all storage assets and set optimal strategies for different power users according to your plan, systematically optimizing ROI."
+         },
+         "ServiceObject": {
+             "title": "Who We Serve",
+             "desc": "We provide integrated solutions for different participants in the energy storage field. With our assistance, your device connection, data stability, operational efficiency, business management, user experience, and algorithm iteration can all receive robust technical support."
+         },
+         "CloudBrain": {
+             "title": "Cloud Brain of Storage Assets",
+             "items": [
+                 {"title": "Smart O&M", "desc": "Real-time monitoring, fast fault localization, predictive maintenance to ensure O&M quality and reduce holding costs."},
+                 {"title": "Lean Operations", "desc": "Continuously optimized operation strategies represent higher operational revenue, which determines product value."},
+                 {"title": "Data Infrastructure", "desc": "By accumulating and analyzing operation data, gradually improve equipment quality and warning capabilities to enhance product competitiveness."},
+                 {"title": "Risk Control", "desc": "UBOS IoT platform acts as a base, providing stable architecture to dock various brands of storage cabinets and core components, achieving soft/hard decoupling."},
+                 {"title": "Customer Reach", "desc": "Continuous customer contact after sales helps understand real usage and increases subsequent sales opportunities."},
+                 {"title": "Smart Algorithms", "desc": "Building valuable algorithm application scenarios through AI algorithm accumulation."}
+             ]
+         },
+         "Solution": {
+             "title": "Full Lifecycle Solution for Professional Teams",
+             "items": [
+                 {"title": "One Platform, All Brands", "subtitle": "Connect", "desc": "By building 'Thing Models' to adapt to different brands of storage equipment, providing a unified management platform for operators. Supporting component-level (PCS, BMS, Cell) soft/hard decoupling for integrators to ensure robust supply chain management."},
+                 {"title": "Station Status at a Glance", "subtitle": "Monitoring", "desc": "Providing detailed information of each storage station for different scenarios like operation, O&M, and investment analysis, offering full data links for decision support."},
+                 {"title": "Strategy Center, Experience Replication", "subtitle": "Arbitrage", "desc": "Providing convenient operation modes for revenue-related strategies like arbitrage and demand management, supporting backtesting based on historical data to evaluate theoretical yield models."},
+                 {"title": "Remote O&M, Control Strategies", "subtitle": "Remote Control", "desc": "Supporting remote control of all edge devices (not limited to storage), helping O&M teams remotely troubleshoot faults and execute emergency operations."},
+                 {"title": "Custom O&M Strategies, Ticket Tracking", "subtitle": "Alert & Ticket", "desc": "Supporting users to customize O&M strategies and alerts based on business needs, matching corresponding tickets to help customers build a complete O&M system and reduce asset holding costs."},
+                 {"title": "Automated Revenue Calculation", "subtitle": "Price & Revenue", "desc": "Providing price management modules and configuring revenue algorithms for each station. The system automatically calculates revenue data, supporting operational quality measurement and billing."},
+                 {"title": "Long-term Connection via App", "subtitle": "Mobile", "desc": "Providing mobile apps for end-users to perceive running status in real-time, establishing long-term connections for secondary sales opportunities."}
+             ]
+         },
+         "BusinessGrowth": {
+             "title": "How We Help You Grow",
+             "subtitle": "Standardized UBESS Products",
+             "desc": "We provide standardized products for your storage business, assisting you to quickly solve technical difficulties and providing technical support for business implementation.",
+              "items": [
+                 {"title": "Storage Business Platform", "desc": "Supporting platforms for asset management, revenue calculation, operation monitoring, O&M suggestions, and ticket management."},
+                 {"title": "Overseas Capability", "desc": "Providing application adaptation capabilities for major global markets to help enterprises expand globally."},
+                 {"title": "User Touchpoints", "desc": "Establishing continuous connection between enterprises and users through App and system platforms to master user resources."},
+                 {"title": "After-sales Engineering", "desc": "Fully supporting after-sales through alert rule engines and ticket management to improve market satisfaction and brand reputation."},
+                 {"title": "Remote OTA", "desc": "Turning devices into systems that can be continuously upgraded and scheduled, optimizing customer revenue and expanding functionalities."},
+                 {"title": "Soft/Hard Decoupling", "desc": "Supporting access to different EMS, microgrid controllers, meters, charging piles, building unified data models."},
+                 {"title": "Robust IoT Platform", "desc": "Overcoming technical difficulties in years of IoT practice, establishing standardized technical architecture."},
+                 {"title": "Data Security", "desc": "Global cloud platform providing end-to-end data security ensuring global business safety and data integrity."},
+                 {"title": "Computing Solutions", "desc": "Mature edge-cloud collaborative algorithms and optimized data storage providing reliable computing support."},
+                 {"title": "Big Data Platform", "desc": "Providing infrastructure for data governance and mining to help you build competitive advantages using data."}
+             ]
+         }
+      },
+      "HEMS": {
+        "Hero": {
+          "title": "Household HEMS",
+          "desc1": "Creating smart scenarios for household energy use, effectively reducing energy costs and providing strategic support for various extreme scenarios.",
+          "desc2": "Providing mature HEMS solutions to help partners solve problems such as European spot power data, power trading, and 14.a energy bills involved in the expansion of energy storage business overseas."
+        },
+        "Intro": {
+          "title": "What is Household HEMS",
+          "desc": "Automatically following electricity price changes and household load needs, controlling household PV, battery storage, appliances, and charging piles, reducing user energy costs under the premise of ensuring household energy safety."
+        },
+        "Management": {
+          "title": "Build Smart Home Energy Management",
+          "desc": "Helping users adjust energy usage habits, optimize household energy costs, and step-by-step implement automation strategies related to energy saving.",
+          "items": [
+             {"title": "Household Power Limit", "desc": "Responding to grid demands, accepting remote scheduling instructions, automatically limiting total household power."},
+             {"title": "Grid Feed-in Limit", "desc": "Intelligently automatically configuring grid feed-in power according to grid dynamic demands."},
+             {"title": "Self-consumption", "desc": "Solar power is prioritized for household use, and excess power is automatically stored in storage devices."},
+             {"title": "Time-of-use", "desc": "Supporting custom load charging/discharging periods, autonomously planning power usage."},
+             {"title": "Battery Priority", "desc": "Prioritizing solar power storage into devices to ensure batteries are always 'fully charged'."},
+             {"title": "Smart Mode", "desc": "Automatically choosing the most money-saving periods for charging/discharging, maximizing electricity bill savings."}
+           ]
+        },
+        "SmartIter": {
+           "items": [
+             {"title": "AI Optimized Usage, Monthly Bill Reduced by ~30%", "desc": "AI system adjusts annual usage through dynamic price strategies, spending less during peak hours, helping users save about 30% on monthly electricity bills."},
+             {"title": "Priority Power for Critical Devices", "desc": "Automatic switch to storage power during outages. Battery power prioritizes high-priority loads. When low, it cuts other loads to retain minimum power for critical appliances."},
+             {"title": "EEBUS & 14.a Compliance for Grid Response", "desc": "HEMS provides standardized solutions for whole-house distribution, connecting PV, storage, chargers, meters, heat pumps. Supports 14.a energy bill to assist overseas expansion."}
+           ]
+        },
+        "CloudPlatform": {
+           "title": "Build Household Storage Cloud Platform",
+           "desc": "Providing one-stop technical services for your overseas business by building unified management platforms, installer platforms/apps, end-user apps, and ticket management platforms."
+        },
+        "SubProducts": {
+          "items": [
+             {"title": "Energy IoT Base UBOS", "desc": "Achieving collaborative scheduling of multiple device types through mature IoT platform, building high-stability business systems."},
+             {"title": "UltimateBox Household Cloud", "desc": "Real-time monitoring, active anomaly identification, and remote O&M. Managing global business on one platform for lifecycle management and faster response."},
+             {"title": "Installer Management Platform", "desc": "Establishing standard entry and training mechanisms for global installers, ensuring personnel are qualified before working to improve quality."},
+             {"title": "Installer APP", "desc": "Creating convenient standardized installation processes with software to simplify worker tasks and reduce delivery costs."},
+             {"title": "Mobile Energy Terminal APP", "desc": "Providing product delivery services starting from design consultation, creating excellent interactive experiences for mobile terminals."},
+             {"title": "Ticket Management Platform", "desc": "Linking alerts with tickets to build a 3-level after-sales process for fast fault localization, accountability, and timely handling."}
+          ]
+        },
+        "Support": {
+           "title": "Global Technical Support",
+           "desc": "Pre-planning based on local policies of global markets and equipping with multi-language systems to escort customer business overseas."
+        }
+      },
+      "Operation": {
+        "Hero": {
+          "title": "C&I Storage Operation Service",
+          "desc1": "Smart management helps partners improve the return on investment (ROI) of energy storage projects.",
+          "desc2": "Worry-free Custody | High Returns | Fast Payback | Long Life"
+        },
+        "Intro": {
+          "title": "What Can UltimateBox Do For You",
+          "desc": "UltimateBox provides full-custody O&M services for storage stations based on our cloud platform, connecting and managing all your storage assets. We realize unified access and efficient collaboration of cross-brand storage cabinets. No need for standalone servers; we handle data processing, strategy formulation, and operation management. You only need to focus on ROI. We tailor optimal strategies for each station, continuously optimize asset revenue, making risks controllable and returns predictable."
+        },
+        "Benefits": {
+          "items": [
+             {
+               "title": "Revenue Optimization", 
+               "desc": "Centrally managing all your storage assets and optimizing station operations through adapted regional prices and 'one station, one policy' charging/discharging strategies to continuously improve revenue performance.\nBased on smart algorithms and rich practical experience, we tailor strategies for each station. Comprehensively considering battery health vs cycle count balance, station status, and price signals, and optimizing based on historical load curves.\nContinuously summarizing issues in actual operation and iterating strategies to help your assets release greater profit space."
+             },
+             {
+               "title": "Improve Equipment Uptime", 
+               "desc": "Systematically ensuring stable equipment operation, optimizing uptime days to stabilize revenue.\nWe monitor equipment status in real-time, denoise and interpret massive alerts, letting you clearly understand the reasons and potential risks behind alerts to determine the next steps, avoiding losses caused by downtime.\nAt the same time, we issue professional equipment reports, presenting complete analysis and judgment bases to help you communicate efficiently with integrators on responsibility definition, ensuring problems are solved quickly."
+             }
+          ]
+        },
+        "Cost": {
+           "title": "Reduce Management Costs",
+           "desc": "Besides all-round operation services, we provide a Station Management Platform and Mobile App, intuitively presenting each station's running status and billing content, letting you and owners clearly understand operation data, reducing communication costs and management pressure.",
+           "items": [
+             {
+               "title": "Billing & Splitting",
+               "desc": "No need for manual statistics and repeated checking at month-end. We support dual billing for storage and meters, custom settlement days, automatically summarizing operation data to generate clear bills. This allows you and owners to reconcile easily, quickly understand monthly revenue, and supports multi-party revenue splitting."
+             },
+             {
+               "title": "System Support - Platform & APP",
+               "desc": "[Management Platform] Presents the running status of each station, making management clear at a glance.\n[Mobile App] Provides intuitive data display for you and owners, reducing communication costs and establishing a link between you. Owners can also quickly check payment status via mobile bills, making management more efficient and easier."
+             }
+           ]
+        },
+        "Scenes": {
+           "title": "Extended Scenarios",
+           "desc": "Beyond basic operation services, we provide services to explore potential revenue space and expand profit boundaries for your energy assets. Through these services, we help you achieve broader business layout and profit growth.",
+           "items": [
+              {"title": "Data Assets", "desc": "We establish complete operation reports and owner billing data for you, comprehensively recording the asset operation process. In future asset trading, these authentic reliable data will be powerful value references."},
+              {"title": "Demand Management", "desc": "Combined with mature algorithms and operation experience, we provide smart demand following solutions, ensuring storage arbitrage strategies do not affect your demand prices, effectively ensuring owners do not incur extra demand charges."},
+              {"title": "PV-Storage Synergy", "desc": "Connecting PV systems for your storage stations, performing generation prediction and collaborative strategy execution, enabling efficient linkage between PV and storage to improve overall revenue."},
+              {"title": "VPP", "desc": "Helping your stations access Virtual Power Plant (VPP) systems, flexibly participating in demand response and grid scheduling to open up new revenue channels."}
+           ]
+        },
+        "Footer": {
+           "title": "Choose UltimateBox Full Custody",
+           "desc": "Through continuously optimized operation strategies, we provide revenue space optimization and stable operation capabilities for your storage assets, while reducing management costs layer by layer, fully mining asset value, making custody more reassuring and asset returns more predictable."
+        }
+      },
+      "Solution": {
+        "VPP": {
+          "Hero": {
+            "title": "Virtual Power Plant (VPP) Solution",
+            "desc": "Driven by 'Dual Carbon' goals, the state has issued a series of energy policies to accelerate the construction of a new power system, improving its comprehensive regulation capability and energy efficiency.\nUltimateBox connects 'Grid-Platform-DN-Edge Network' links by docking DL/T 1867—2018 power demand response interaction specifications, realizing refined energy management of 'Peak Shaving, Valley Filling, Controllable Load'."
+          },
+          "Policy": {
+            "title": "Industry Policy",
+            "items": [
+               {"title": "Implementation Plan for Promoting High-quality Development of New Energy", "content": "Vigorously improve the comprehensive regulation capability of the power system, accelerate the participation of EV charging networks, virtual power plants, etc. in system regulation.", "source": "Source: NDRC"},
+               {"title": "Guiding Opinions on Accelerating the Development of New Energy Storage", "content": "Encourage aggregation of UPS, EVs, user-side storage, etc., combined with institutional innovation to explore new business models like smart energy and VPP.", "source": "Source: NDRC"},
+               {"title": "Implementation Plan for Science and Technology Supporting Carbon Peaking and Carbon Neutrality", "content": "Establish a batch of comprehensive 'Source-Grid-Load-Storage-Data' virtual power plants suitable for distributed energy.", "source": "Source: Ministry of Science and Technology"},
+               {"title": "Encourage VPP Participation in Power Trading", "content": "EV charging piles, user-side storage, VPP operators, and storage operators can participate as market entities and gain income.", "source": "Source: Shandong DRC"}
+            ]
+          },
+          "GovPlatform": {
+            "title": "Government-side Demand Response Platform",
+            "desc": "Helping governments establish provincial/city-level demand response scheduling platforms through VPP technology to realize refined energy consumption management.",
+            "features": [
+               {"title": "Deepen Power Demand Side Management", "desc": "Use economic levers to guide power users to actively reduce peak loads and improve their refined energy management capability."},
+               {"title": "Optimize Resource Allocation", "desc": "Solve seasonal and time-based power shortages and relieve the pressure of supply-demand balance caused by growing loads."},
+               {"title": "Flexible Configuration", "desc": "Flexible setting for multiple configurations, e.g., peak shaving alarm thresholds, invitation status success range settings, etc."},
+               {"title": "Big Data Computing", "desc": "Perform big data analysis based on user historical data to calculate user baselines, signal lines, and potentials."}
+            ]
+          },
+          "Aggregator": {
+            "title": "Load Aggregator VPP Response System",
+            "desc": "Providing complete system solutions for enterprises aiming to become load aggregators, mainly building platforms around user screening, KPI scoring, and compliance calculation.",
+            "items": [
+               {"title": "User Screening", "desc": "Accurately locate users through baseline statistics, potential prediction, and screening of formal/backup participating users."},
+               {"title": "KPI Scoring", "desc": "Score users through peak shaving completion rate, compliance rate, event activity, etc., allowing regulators to know the status in real-time."},
+               {"title": "Compliance Calculation", "desc": "View compliance from three dimensions: event compliance, user event compliance, and contract compliance."}
+            ]
+          },
+          "Component": {
+            "title": "Controllable Load Control Components",
+            "desc": "Providing component products that can automatically adjust edge grids, freeing partners from relying on manual load adjustment, allowing experience replication.",
+            "items": [
+               {"title": "BA Building Control", "desc": "Improve energy efficiency, building management efficiency, comfort through refined control of building internal systems."},
+               {"title": "IoT Terminal Control", "desc": "Realize real-time monitoring and control of IoT devices and facilities through UbOS platform, providing reliable data subscription services."}
+            ]
+          },
+          "Trends": {
+             "title": "Future Trends",
+             "items": [
+                {"title": "Government Perspective", "desc": "VPP is an important construction direction for the country to carry out new power system construction and achieve Dual Carbon goals."},
+                {"title": "Commercial Perspective", "desc": "Power sales companies with VPP at the core will gradually participate in market-oriented power trading to achieve energy resource integration."},
+                {"title": "Technical Perspective", "desc": "VPP will vigorously promote the access and aggregation of distributed PV and other resources to interact with the main grid."}
+             ]
+          }
+        },
+        "IoT": {
+          "Hero": {
+            "title": "IoT Integration: Building IoT Infrastructure for Group Enterprises",
+            "desc": "Our services are dedicated to providing one-stop IoT integration services for projects nationwide for group enterprises.\nWe aim to use 'standardized projects + customized services' to help partners solve fragmentation problems and build a single IoT platform consistent with group business attributes."
+          },
+          "Challenges": {
+            "title": "Industry Challenges",
+            "items": [
+               {"title": "Fragmentation", "desc": "Different standards, protocols, platforms, and technologies are incompatible, leading to IoT fragmentation.", "solution": "Building a single IoT platform and establishing protocols consistent with business is the optimal solution."},
+               {"title": "Management & O&M Costs", "desc": "'Making smart O&M costs lower than generated revenue' is the prerequisite for smart investment.", "solution": "We believe software-hardware decoupling, achieving true hardware heterogeneity and data homogeneity, is essential for controlling costs and risks."},
+               {"title": "Data Asset Mining", "desc": "Fragmentation leads to multi-source data integration issues, raising data mining costs.", "solution": "We provide long-term project tracking services to build models with partners, allowing 'experience to be replicated'."},
+               {"title": "Smart Scene Construction", "desc": "The complexity of IoT makes the cost of building smart scenes high for a long time.", "solution": "We provide a cross-brand 'Rule Engine' tool, allowing business personnel to directly configure smart scenes."}
+            ]
+          },
+          "Positioning": {
+            "title": "Service Positioning",
+            "desc": "We are dedicated to providing comprehensive one-stop solutions and full lifecycle services for enterprises that have never set foot in the smart field, helping them smoothly embrace transformation."
+          },
+          "Services": {
+             "Design": {
+                "title": "1. Scene Design",
+                "desc": "Providing scene design services for your business needs. We offer hardware selection, optimize networking, and guide on-site construction.",
+                "items": [
+                   {"title": "Hardware Selection", "desc": "Providing hardware selection for different scenes and supporting customization."},
+                   {"title": "Networking Design", "desc": "Optimizing networking methods with the goal of reducing networking costs."},
+                   {"title": "Point Layout", "desc": "Guiding on-site construction to ensure the effectiveness of installation and layout."},
+                   {"title": "Subsystem Selection", "desc": "Choosing subsystems that best meet scene needs and integrating efficiently."}
+                ]
+             },
+             "Platform": {
+                "title": "2. IoT Platform Architecture",
+                "desc": "Based on years of IoT project experience, we abstracted the UbOS-IoT platform product. It provides stable IoT platform technical support from the partner's perspective."
+             },
+             "Model": {
+                "title": "3. Thing Model & Domain Model",
+                "desc": "We customize thing models for each partner, aggregating different brand devices into one model to ensure data consistency.",
+                "items": [
+                   {"title": "Hardware Heterogeneity, Data Homogeneity", "desc": "Supporting direct device connection to private IoT platforms, clarifying data ownership."},
+                   {"title": "One Access, Permanent Use", "desc": "Providing a unified protocol for northbound applications to subscribe to IoT data."},
+                   {"title": "Group Business, Protocol Formulation", "desc": "Deeply researching business and establishing 'Domain Models' based on standards."},
+                   {"title": "Replicable Experience", "desc": "Accumulating experience to build a 'Domain Model' based on iterative models."}
+                ]
+             },
+             "Access": {
+                "title": "4. Access Service",
+                "desc": "Achieving end-to-end service experience through access services, helping partners build a single internal IoT platform.",
+                "items": [
+                   {"title": "Device Direct Connect", "desc": "Supporting direct device connection, removing unnecessary data transfer."},
+                   {"title": "Mainstream Cloud Compatibility", "desc": "Opening up docking with mainstream public cloud IoT platforms."},
+                   {"title": "Subsystem Docking", "desc": "Supporting docking for special business subsystems, treating them as soft gateways."},
+                   {"title": "Device Library", "desc": "Top 10 device libraries in dozens of fields ensuring cross-brand adaptability."}
+                ]
+             },
+             "Security": {
+                "title": "5. Security Solution",
+                "desc": "Providing complete IoT security solutions including Access Security, Service Security, Data Security, and Server Security."
+             },
+             "Implement": {
+                "title": "6. Implementation & Commissioning",
+                "desc": "We have abstracted standardized service processes from years of experience to ensure on-site data accuracy long-term.",
+                "items": [
+                   {"title": "Asset Tree Construction", "desc": "Providing complete asset tree management modules."},
+                   {"title": "Point Deployment", "desc": "Managing deployment location for each single point device."},
+                   {"title": "On-site Commissioning", "desc": "Guiding construction teams and dispatching engineers for verification."}
+                ]
+             },
+             "RuleEngine": {
+                "title": "7. Unified Rule Engine",
+                "desc": "Providing a cross-brand unified rule engine to help users autonomously configure complex smart scenes, accelerating iteration efficiency."
+             },
+             "DataSubs": {
+                "title": "8. Data Subscription & Monitoring",
+                "desc": "Outputting standardized data subscription mechanisms and security logs via the platform."
+             }
+          }
+        },
+        "DoubleCarbon": {
+          "Hero": {
+             "title": "City-level Dual Carbon Platform - Panoramic Carbon Map",
+             "desc": "Achieving carbon peaking by 2030 and carbon neutrality by 2060 is a major strategic decision in China. Implementing the 'Dual Carbon' strategy is the only way to break resource and environmental constraints and achieve high-quality sustainable development."
+          },
+          "Challenges": {
+             "title": "Industry Challenges",
+             "items": [
+                {"title": "3060 Mandatory Emission Control", "desc": "Under the '3060 Dual Carbon' goal background, China's public utilities and energy companies are accelerating the pace of low-carbon transformation."},
+                {"title": "Unclear Emission Statistics", "desc": "Due to industrial structure adjustment and rapid technological changes, carbon emission-related parameters are constantly changing, and problems like large deviations in energy consumption data calculation still exist."},
+                {"title": "Difficulty in Accessing Massive Data Nodes", "desc": "Sensors and smart meters vary widely, communication links are diverse, and protocols differ, leading to inconsistent system and data architectures."}
+             ]
+          },
+          "Positioning": {
+             "title": "Service Positioning",
+             "desc": "Dual Carbon technology integration service provider, offering authentic reliable landing experience and city dual carbon solutions, helping customers build full-scene visual dual carbon platforms."
+          },
+          "CIM": {
+             "title": "City-level CIM - Panoramic Carbon Map",
+             "desc": "To achieve dual carbon goals, government departments first need to understand the dynamics of carbon emission 'big households'.\nIn the past, these problems required much manpower to investigate, but now a 'map' can present the answer. Through the 'Panoramic Carbon Map' created by city-level CIM, relevant departments can view the carbon emission proportion of the whole province, cities, and districts in 'one map'."
+          },
+          "Experience": {
+             "title": "Experience in Building First-tier City Dual Carbon Platforms",
+             "desc": "Assisting the implementation of national dual carbon policies, establishing carbon emission monitoring for buildings over 20,000 square meters in a certain city, realizing CIM presentation of carbon footprints.",
+             "items": [
+                {"title": "Emission Supervision"},
+                {"title": "Renewable Energy Supervision"},
+                {"title": "Building Supervision"},
+                {"title": "Performance & Comprehensive"}
+             ]
+          },
+          "IoT": {
+             "title": "Data Access Service + IoT Platform",
+             "desc": "We focus on the long-term service model in the IoT field, helping partners build a single internal IoT platform through access services.",
+             "subDesc": "Through UbOS IoT product base, we realized hardware heterogeneity and data homogeneity, supporting access of different manufacturers, protocols, models, and terminal types.",
+             "items": [
+                {"title": "1. UbOS IoT Platform", "desc": "Facing the building access needs of the entire city, we use UbOS IoT platform as the middle layer between business and perception devices."},
+                {"title": "2. Massive Data & Computing Optimization", "desc": "Using edge algorithms and scalable architecture design to ensure the stability of massive data computing power foundation."},
+                {"title": "3. Implementation & Commissioning", "desc": "Providing complete service support from installation guidance, asset point matching, on-site joint debugging verification, etc., to ensure long-term data accuracy."}
+             ]
+          }
+        },
+        "DigitalTwin": {
+          "Hero": {
+            "title": "Digital Twin - Building a Digital World that Drives Business Evolution",
+            "desc": "By establishing a digital model throughout the entire lifecycle of a system or object, we gain insights to help decision-making, and allow expert experience to be digitized, so that experience can be saved, replicated, and transferred.\nAt the same time, we provide 3D visualization technology to effectively improve the information transmission rate of massive data and complex scenarios, combined with simulation, machine learning, and deduction to solve unexpected problems."
+          },
+          "Value": {
+             "title": "01 Definition of Value",
+             "Principle": {
+               "title": "1. Working Principle of Digital Twin",
+               "desc": "Digital Twin is a virtual model used to accurately reflect physical objects and perform research, feedback, and control. This virtual model consists of at least three parts: 'Sensors', 'Computational Models', and 'Control Strategies'."
+             },
+             "Advantage": {
+               "title": "2. Advantages and Benefits of Digital Twin",
+               "items": [
+                  {"title": "3D Visualization", "desc": "In large-scale scenarios such as smart cities, smart communities, and IOCs, we use 3D visualization to help users improve the information transmission rate of massive data."},
+                  {"title": "Perception and Control", "desc": "Through digital means, we digitize expert experience that could not be saved before, and provide the ability to save, copy, modify, and transfer it."},
+                  {"title": "Measurement, Analysis and Prediction", "desc": "For large and complex scenarios, we establish a virtual environment to provide measurement, analysis, prediction and other processing capabilities helping to establish plans for different problems."}
+               ]
+             },
+             "Types": {
+               "title": "3. Types and Applications of Digital Twin",
+               "items": [
+                  {"title": "Component Twin", "desc": "Functional components are the smallest examples of digital twins, existing as part of an asset."},
+                  {"title": "Asset Twin", "desc": "Multiple components work together to form a so-called asset. Different components will generate a large amount of available performance data, which can be converted into valuable insights."},
+                  {"title": "System Twin", "desc": "Different types of assets work together to form a system, and the system can provide interaction data between assets and provide effective insights."},
+                  {"title": "Process Twin", "desc": "Process is the largest dimension of digital twin, revealing how systems collaborate and creating a complete virtual environment."}
+               ]
+             }
+          },
+          "Visualization": {
+             "title": "02 3D Visualization",
+             "desc": "To improve the information transmission rate, UltimateBox provides complete 3D visualization technical services to help partners perceive information faster and make precise decisions more in line with business direction.",
+             "scopes": [
+                {"title": "Component Modeling"}, {"title": "Smart Building"}, {"title": "Smart Park"}, {"title": "Smart Community"}, {"title": "Smart City"}, {"title": "Control Center"}
+             ]
+          },
+          "Perception": {
+             "title": "03 Perception and Control",
+             "desc": "Through digital means, we digitize expert experience that could not be saved before, and provide the ability to save, copy, modify, and transfer it.",
+             "steps": [
+                {"title": "Inventory", "desc": "Collect 'full lifecycle' data through sensors and business data to build a complete data scenario for the problem to be analyzed."},
+                {"title": "Analyze Problem", "desc": "When there is sufficient information, industry experts can find the problem through data and discover the reason for our current dilemma."},
+                {"title": "Expert Experience", "desc": "Let the business department provide real scenarios, and industry experts provide methodology and experience value to find solutions and implementation strategies adapted to current problems."},
+                {"title": "Control Strategy & Batch Promotion", "desc": "We will use IoT and algorithm capabilities to achieve long-term stable execution of strategies and apply expert experience to all aspects of the business."}
+             ]
+          },
+          "Measure": {
+             "title": "04 Measurement, Analysis and Prediction",
+             "desc": "The core value of digital twin lies in being able to analyze and predict future trends after building a complete model, and derive a priori indicators of core business, helping governments and enterprises gain valuable time windows for adjusting strategies and policies.",
+             "steps": ["Build Perception", "Data Quantification", "Prediction"],
+             "examples": [
+                {"title": "1. Asset Twin", "desc": "Facing the wake problem in the wind power field, digital twin can model the relationship between wind turbines and wind energy, and model the positions of wind turbines in the entire wind farm to build an optimal dynamic plan."},
+                {"title": "2. Process Twin", "desc": "We build a complete city-level dual carbon platform by laying a perception network in important buildings throughout the city using the carbon model as a deduction basis."}
+             ]
+          }
+        },
+        "ChargingPile": {
+          "Hero": {
+             "title": "New Energy Charging Pile Solution",
+             "desc": "In March 2020, the country listed new energy vehicle charging piles as one of the seven new infrastructure areas. \nUltimateBox provides data interconnection and unified remote intelligent operation and maintenance management services for scattered new energy charging piles through the new energy charging pile solution."
+          },
+          "Challenges": {
+             "title": "01 Industry Challenges",
+             "items": [
+                {"title": "Massive Device Access and Data Concurrency", "desc": "Charging piles are diverse, dispersed, and large in number. Different facilities are bound to different cloud platforms. Charging operators need an access platform with massive device connection and high concurrency processing capabilities."},
+                {"title": "Unified O&M Management", "desc": "Different brands of charging piles are managed by multiple platforms, lacking unified device authentication, batch settings, and remote management capabilities, requiring effective monitoring means."},
+                {"title": "Efficient Low-cost Data Analysis", "desc": "The operation platform gathers massive pile data. How to fully mine the value of data, make data generate commercial value, and provide driving force for user business innovation and pile operation."}
+             ]
+          },
+          "SmartCharging": {
+             "title": "02 Smart Charging"
+          },
+          "Architecture": {
+             "title": "04 Solution Architecture"
+          },
+          "Cases": {
+             "title": "06 Success Stories",
+             "AEG": {
+               "title": "Building 'Unified Charging Pile Operation Platform' for AEG",
+               "desc": "We worked with AEG to face the challenges of the charging pile industry. By building a unified charging pile operation platform, we helped AEG as an operator effectively expand channels and quickly deploy charging pile business in China."
+             }
+          }
+        },
+        "Fire": {
+          "Hero": {
+             "title": "Smart Firefighting Solution",
+             "desc": "On January 6, 2023, the China National Fire Rescue Bureau was officially inaugurated. UltimateBox helps local emergency departments and fire departments build city-level fire platforms and refined management of chemical enterprises through smart fire solutions and IoT access platforms, realizing fire safety management and reducing operation and maintenance costs."
+          },
+          "Policy": {
+             "title": "01 Fire Policy",
+             "items": [
+                {"year": "2018", "title": "Opinions on Promoting Urban Safety Development", "desc": "Actively research, develop and promote advanced safety technologies and products such as risk prevention and control, disaster prevention, prediction and early warning, monitoring, personal protection, and emergency disposal."},
+                {"year": "2019", "title": "Conditions for Fire Technical Service Institutions", "desc": "Strengthen the supervision and management of fire technical service activities."},
+                {"year": "2020", "title": "Three-year Action Plan for National Work Safety Remediation", "desc": "Actively promote the application of information technologies such as fire safety networking monitoring and fire big data analysis and judgment, and promote the construction of grassroots fire grid information management platforms."},
+                {"year": "2021", "title": "Opinions on Promoting Emergency Management Informatization Construction", "desc": "Comprehensively improve capabilities in monitoring and early warning, supervision and law enforcement, auxiliary command decision-making, rescue combat, and social mobilization."}
+             ]
+          },
+          "Challenges": {
+             "title": "02 Industry Challenges",
+             "items": [
+                {"title": "City-level Fire Unified Management Platform", "desc": "Dynamic control of fire hazards is weak in active prevention capability, real-time monitoring cannot be implemented, and each fire unit is an 'information island'."},
+                {"title": "Chemical Fire and Work Safety", "desc": "Inadequate implementation of safety responsibilities, poor awareness of compliance, inadequate safety management, and lack of effective supervision and management make relevant safety policies impossible to implement."},
+                {"title": "Massive Device Access and Data Concurrency", "desc": "Fire equipment types are diverse, dispersed, and large in number. Different fire equipment is bound to different cloud platforms."}
+             ]
+          },
+          "Capabilities": {
+             "title": "03 Capabilities Boundary",
+             "CityPlatform": {
+                 "title": "1. City-level Fire Platform",
+                 "point": "Implemented in Ji'an City, Jiangxi Province",
+                 "desc": "Providing a five-platform integrated fire platform including primary platform, secondary platform, social platform, fire government affairs platform, and combat command center.",
+                 "items": [
+                    {"title": "Fire Primary Platform", "desc": "City-level smart fire primary platform, assisting in formulating fire data protocols, and building a one-network unified management platform capable of collecting fire data from all key units in the city."},
+                    {"title": "Fire Secondary Platform & Social Platform", "desc": "Assisting in managing all key units in the jurisdiction and transmitting fire alarm data in real time."},
+                    {"title": "Smart O&M Platform", "desc": "Maintenance units handle the maintenance work of large-area key fire units."},
+                    {"title": "Fire Combat Command Center", "desc": "Providing combat intelligence support for fire dispatch and data decision support."}
+                 ]
+             },
+             "Chemical": {
+                 "title": "2. Refined Management of Chemical Industry Zone Fire",
+                 "point": "Implemented in Shanghai Chemical Industry Zone",
+                 "desc": "Effectively managing enterprises in chemical zones, helping fire departments reduce dangerous fire prevention and disaster prevention and standardized management of fire departments.",
+                 "items": [
+                    {"title": "Inspection Item Standards & Regulations", "desc": "Conduct inspections with minimal learning costs."},
+                    {"title": "Enterprise Scoring", "desc": "Estimate the danger of enterprises based on scores."},
+                    {"title": "Multi-type Fire Task Support", "desc": "Support meeting multiple business needs of fire departments."},
+                    {"title": "Daily Task Scheduling", "desc": "Reasonably assign tasks to inspectors."}
+                 ]
+             },
+             "IoT": {
+                 "title": "3. City-level IoT Access Platform",
+                 "desc": "Through UbOS IoT product base, hardware heterogeneity and data homogeneity are realized, supporting access of different manufacturers, protocols, models, and terminal types.",
+                 "items": [
+                    {"title": "UbOS IoT Platform", "desc": "Stable and reliable data subscription service, extensive access integration of fire equipment and data."},
+                    {"title": "Massive Data & Computing Optimization", "desc": "Over 300,000 points, utilizing edge algorithms and scalable architecture design to ensure stable computing power foundation for massive data."},
+                    {"title": "Smart Fire Equipment Protocol Library", "desc": "For complex scenarios covering 23 major categories of fire equipment and more than 5 suppliers per category, building protocol translators matching terminals and thing models for over 100 brands of equipment."}
+                 ]
+             }
+          },
+          "Cases": {
+             "title": "04 Success Stories",
+             "items": [
+                {"title": "Zhongxiao Online - City-level Fire Platform", "desc": "Fire Primary Platform | Building Smart Fire One-Network Management for a City"},
+                {"title": "Shanghai Chemical Fire Refined Management", "desc": "Building 'Chemical Fire Refined Management Platform' for Shanghai Chemical Detachment"}
+             ]
+          }
+        },
+        "IOC": {
+          "Hero": {
+            "title": "IOC Smart Park: Building a Group-style Unified Park Management Platform",
+            "desc": "We are committed to building a group-style unified park management platform to help our customers effectively communicate management strategies, construct 'domain models' to iterate replicable management experience, design smart scenarios to improve tenant user experience, and establish perception networks to improve the accuracy of industrial investment."
+          },
+          "Trends": {
+            "title": "01 Industry Trends",
+            "items": [
+               {"title": "Real Estate Operation", "desc": "The core is real estate operation, mainly real estate sales and rental income from residences and parks."},
+               {"title": "Operation Service Model", "desc": "Providing high-quality, humanized, and intelligent park operation services to obtain higher added value and operating income."},
+               {"title": "Industrial Investment Model", "desc": "Industrial investment model, technology empowerment + ecological empowerment are key capabilities for building industrial investment."}
+            ]
+          },
+          "Intro": {
+            "title": "03 Product Introduction",
+            "Connection": {
+               "title": "Connectivity",
+               "desc": "UltimateBox IoT platform focuses on decentralized two-way connection and rapid construction of smart scenarios.",
+               "items": [
+                  {"tag": "More", "title": "Widely Applicable Device Connection", "features": ["Multi-scenario support", "Multi-protocol support covering mainstream industrial protocols", "Multiple internet access methods: 2/3/4/5G, WI-FI, LORA, Satellite"]},
+                  {"tag": "Fast", "title": "Fast Delivery & Timely Access", "features": ["Plug and play visualization", "Delivery in as fast as one hour", "AI automatic identification of device status"]},
+                  {"tag": "Good", "title": "High Controllable Two-way Connection", "features": ["Millisecond-level real-time data collection", "Industrial control-level downlink control capability", "High availability continuous operation capability"]},
+                  {"tag": "Saving", "title": "Extremely Simplified Access Cost", "features": ["'Group buying mode' saves hardware costs", "Extremely simple configurable access saves implementation costs", "Optimal cost-performance principle"]}
+               ]
+            },
+            "Benefits": {
+               "title": "Application Benefits",
+               "items": [
+                  {"rate": "Up 30%", "title": "Personnel Efficiency", "features": ["Digital systems reduce manual workload", "System integration replaces manual operation", "Remote device O&M improves efficiency"]},
+                  {"rate": "Down 15%", "title": "Expense Expenditure", "features": ["Energy efficiency analysis helps identify usage habits", "Regular maintenance reduces equipment loss costs"]},
+                  {"rate": "Down 40%", "title": "Waiting Time", "features": ["Smart visitor system reduces waiting time", "Smart parking reduces time finding cars", "Online service platform reduces waiting time"]},
+                  {"rate": "Down 90%", "title": "False Alarm Rate", "features": ["Video AI reduces security false alarms", "High-quality data access filters false alarm data"]}
+               ]
+            },
+            "DomainModel": {
+               "title": "Domain Model Capability",
+               "desc": "Through digital means, we digitize expert experience that could not be saved before, and provide the ability to save, copy, modify, and transfer it.",
+               "items": [
+                  {"title": "Enterprise Activity Model", "desc": "Helping investment departments screen enterprises before investment and control risks during investment."},
+                  {"title": "Park Management Supervision Model", "desc": "Helping owners solidify the 'Park Management Supervision Model' digital means to replicate management experience."},
+                  {"title": "Device Self-control Model", "desc": "Supporting group-side rule engine issuance for direct device control, completing effective 'Device Operation Self-control Model'."}
+               ]
+            }
+          },
+          "Cases": {
+             "title": "04 Success Stories",
+             "items": [
+                {"title": "A Certain Group's Smart Park in Beijing", "desc": "Helping a certain group's digital transformation, using quantifiable data models to improve investment and incubation conversion rates."},
+                {"title": "A Certain Real Estate Headquarters Smart Park", "desc": "Assisting a real estate company to build its headquarters park, improving overall user experience, safety, energy saving, and space utilization."}
+             ]
+          }
+        },
+        "SMB": {
+          "Hero": {
+             "title": "SMB Smart Store Solution",
+             "desc": "In the context of dual carbon, we are committed to helping enterprises achieve low carbon, energy saving, emission reduction and recycling goals while improving economic benefits. Through the smart store solution, we can help you reduce energy and material consumption, optimize logistics and operations, and reduce carbon emissions and environmental impact."
+          },
+          "Challenges": {
+             "title": "01 Industry Challenges",
+             "items": [
+                {"title": "3060 Mandatory Emission Control", "desc": "Under the '3060 Dual Carbon' goal, companies without effective risk control strategies will face increased operational and management costs."},
+                {"title": "Energy Cost", "desc": "Enterprise electricity costs have surged by 10-15%, and peak electricity prices are rising nationwide, causing a surge in energy costs."},
+                {"title": "ESG Brand Premium", "desc": "ESG information disclosure has become mandatory for listed companies. Over 500 ESG green funds invest in independent third-party certified (LEED, WELL) green stores."}
+             ]
+          },
+          "Value": {
+             "title": "02 Value Proposition",
+             "items": [
+                {"title": "Risk & Quality Control", "sub": "Reduce extra energy consumption & O&M costs", "features": ["Real-time monitoring to pinpoint store risks", "Store environment indicators meet standards", "Improve quality control, reduce costs"]},
+                {"title": "Energy Saving & Cost Reduction", "sub": "Reduce store consumption by 18%", "features": ["Cloud-edge integration", "Software-hardware integration", "End-to-end solution", "One-click assessment"]},
+                {"title": "ESG & Value Certification", "sub": "Boost stock price", "features": ["Establish long-term cooperation for LEED/WELL certification", "Polish green store models for batch verification", "Enhance brand image and competitiveness"]}
+             ]
+          },
+          "RiskControl": {
+             "title": "04 Risk and Quality Control",
+             "items": [
+               {"title": "Safety Risk", "desc": "Real-time monitoring of operation status, precise locking of safety risks"},
+               {"title": "Epidemic Risk", "desc": "Store environmental quality indicators meet or exceed domestic epidemic control requirements"},
+               {"title": "Carbon Expenditure Risk", "desc": "Energy management mode improvement, operation towards carbon neutrality"}
+             ]
+          },
+          "EnergySaving": {
+             "title": "05 Energy Saving and Cost Reduction",
+             "Socket": "1. Energy collection and control based on socket granularity",
+             "Loop": "2. Front and back closed loop",
+             "Auto": "3. Automatic opening/closing control strategy",
+             "Collaborative": "4. Energy saving collaborative control strategy",
+             "Emergency": "5. Emergency response control strategy"
+          },
+          "ESG": {
+             "title": "06 ESG and Certification Value"
+          },
+          "Cases": {
+             "title": "07 Success Stories",
+             "items": [
+                {"title": "Lean Operation, Green Brand", "desc": "Using IoT, AI, Big Data to achieve digital and intelligent retail models for shops."}
+             ]
+          }
+        },
+        "ControlCenter": {
+          "Hero": {
+             "title": "New Energy Control Center Toolbox",
+             "desc": "UltimateBox provides a unified supervision, dispatching, decision-making and command control center screen for wind power and photovoltaic control centers through the New Energy Control Center Toolbox."
+          },
+          "Matrix": {
+             "title": "Product Matrix",
+             "desc": "Gathering energy and controlling overall situation, technology leading, smart management, safe operation",
+             "items": [
+               {"title": "Station Panorama 3D Visualization", "desc": "Large screen visualization, easily build data insight"},
+               {"title": "Station Digital Decision", "desc": "Instant grasp of the situation, providing accurate and timely data support"},
+               {"title": "IoT Platform", "desc": "Massive data processing capabilities to help you improve business efficiency"}
+             ]
+          },
+          "Panorama": {
+             "title": "01 Station Panorama 3D Visualization",
+             "desc": "Real-time monitoring, intelligent operation, data visualization, operation transparency. Large screen visualization, easily build data insight, helping managers understand station operation from all dimensions."
+          },
+          "Decision": {
+             "title": "02 Station Digital Decision",
+             "desc": "Data driven, excellent management, intelligent analysis, precise decision making. Providing accurate and timely data support helping managers make more optimized and precise decisions."
+          },
+          "IoT": {
+             "title": "03 IoT Platform",
+             "desc": "Edge computing, safe and reliable; Industry experience, transfer and reuse. Massive data processing capabilities to help you improve business efficiency and create more commercial value."
+          },
+          "Cases": {
+             "title": "04 Success Stories",
+             "items": [
+                {"title": "A Certain Energy Company", "desc": "Building a refined new energy management platform from macro to micro through Unity 3D visualization solution."},
+                {"title": "A Certain Power Plant", "desc": "Using 3D visualization and modeling technology to restore important equipment and operation processes."},
+                {"title": "A Certain Electric Power", "desc": "Smart power plant platform, based on digital twin concept, using 3D simulation to control overall situation."},
+                {"title": "A Certain Large Screen", "desc": "New energy management platform, based on digital twin concept, integrating business system data to create virtual wind farm."}
+             ]
+          }
+        }
+      }
+    },
+    "Service": {
+      "title": "Services",
+      "subtitle": "｜ One-stop Solution",
+      "desc": "Providing one-stop solutions for energy service providers to solve technical difficulties in business expansion.",
+      "features": {
+        "space": "Space Management",
+        "iot": "IoT Platform",
+        "gateway": "Edge Gateway",
+        "engine": "Rule Engine"
+      },
+      "watchVideo": "Watch Full Video",
+      "UBOS": {
+          "Hero": {
+              "title": "UltimateBox IoT Platform",
+              "desc": "Providing decentralized IoT fragmentation solutions, building a private IoT enablement platform integrating DMP, CMP, and AEP, helping partners quickly build stable perception networks."
+          },
+          "Advantages": {
+              "title": "Product Advantages",
+              "desc": "As an IoT platform, UbOS provides the following core values to clear obstacles for partners who need to use IoT capabilities.",
+              "tabs": {
+                  "business": "Business",
+                  "technology": "Technology",
+                  "equipment": "Equipment",
+                  "ops": "Operation"
+              },
+              "Business": {
+                  "title": "Business",
+                  "items": [
+                      {"title": "Rapid Launch", "desc": "Flexible deployment and charging models, quickly building a unified private IoT platform for enterprises at different stages and diverse business scenarios."},
+                      {"title": "Tech Cost Reduction", "desc": "Providing effective and robust underlying data for application development teams by solving fragmentation problems."},
+                      {"title": "Massive Device Library", "desc": "Accumulating top 10 device libraries in dozens of fields ensuring adaptability for cross-brand docking."},
+                      {"title": "Narrowing Tech Chain", "desc": "Solving device, communication, data storage technical issues through product capabilities and services, allowing partners to focus on business development and optimize team roles."},
+                      {"title": "No Specified Module", "desc": "Device access does not require specified communication modules, achieving access and unified management without changing the status quo."},
+                      {"title": "Private Deployment", "desc": "Supporting public cloud, private cloud, and other deployment methods."}
+                  ]
+              },
+              "Technology": {
+                  "title": "Technology",
+                  "items": [
+                      {"title": "Massive Connection", "desc": "Single cluster supports millions of device connections, supporting ultra-large-scale IoT device access needs."},
+                      {"title": "Scalable", "desc": "Architecture design supports scalability, automatically adjusting computing power schemes based on business pressure, supporting public cloud, private cloud, physical machine deployment."},
+                      {"title": "Stability", "desc": "Experience in multiple provincial projects, using distributed, high-availability, high-reliability clusters, providing multiple security mechanisms."},
+                      {"title": "Data Security", "desc": "Device access supports multiple identity authentication strategies, supporting TLSv1.2 link encryption; system management based on RBAC permission system ensuring data security during transmission and use."},
+                      {"title": "Compute Optimization", "desc": "Effective reduction of IoT platform computing costs through mature middleware and edge computing, making business value greater than technical costs."},
+                      {"title": "Thing Model", "desc": "Customizing thing models suitable for business for each partner, aggregating devices of different brands into one thing model to ensure data consistency."}
+                  ]
+              },
+              "Equipment": {
+                  "title": "Equipment",
+                  "items": [
+                      {"title": "Multi-platform Docking", "desc": "Covering BAT, Huawei, three major operators and other mainstream platforms, supporting docking for device manufacturer platforms, ensuring integrity of cloud-to-cloud docking."},
+                      {"title": "Multi-protocol Support", "desc": "Supporting mainstream IoT protocols, edge gateways, and access to various private protocols."},
+                      {"title": "Hardware Decoupling", "desc": "Platform supports device direct connection, fully mastering data sources, eliminating subsequent risks of cloud-to-cloud docking, fully owning data assets."},
+                      {"title": "Message Adaptation", "desc": "Through data cleaning, device data of different categories, brands, and batches conform to thing model definitions, ensuring long-term stability of northbound application uplink and downlink, avoiding application system renovation after device or supplier changes."}
+                  ]
+              },
+              "Ops": {
+                  "title": "Operation",
+                  "items": [
+                      {"title": "Unified Management", "desc": "Providing a unified O&M platform, unified management and alarm perception for different brand devices, eliminating siloed device management."},
+                      {"title": "O&M Support", "desc": "Helping partners transition from point O&M to network O&M through modules such as work orders, device ledgers, point management, tariff calculation."},
+                      {"title": "Rule Engine", "desc": "Platform supports command issuance, ensuring different brand devices operate under the same rule engine, helping partners quickly build smart scenarios."},
+                      {"title": "Data Governance", "desc": "Supporting distribution and authentication of different data subscriptions, enabling one platform to support business scenarios of different application systems."}
+                  ]
+              }
+          },
+          "Position": {
+              "title": "Product Positioning",
+              "items": [
+                  {"title": "Complexity and Variability", "desc": "UbOS is positioned as a non-application system platform between devices and applications, committed to helping partners manage complexity and variability in the IoT field."},
+                  {"title": "Private IoT Platform", "desc": "We provide IoT platform products for enterprises and individuals with R&D capabilities, helping partners build private IoT platforms and build stable application R&D foundations through platform capabilities."},
+                  {"title": "Build Smart Apps from 0-1", "desc": "At the same time, we provide technical services to help enterprises not yet in the smart field build perception networks and smart applications from 0-1. For details, please pay attention to the 'IoT Integration' solution."}
+              ]
+          },
+          "Boundary": {
+              "title": "Product Boundary",
+              "desc": "UbOS provides complete IoT platform coverage, providing full lifecycle protection for end-to-end connections."
+          },
+          "Sales": {
+              "title": "UbOS IoT Platform Pricing",
+              "desc": "UbOS provides different startup modes for partners at different stages."
+          }
+      }
+    },
+    "Partner": {
+      "title": "Grow with Partners",
+      "desc": "Successful application experience from many well-known enterprises"
+    }
+  },
+  "ProductIndex": {
+     "title": "Products Center",
+     "desc": "UltimateBox provides comprehensive IoT and Energy products",
+     "items": [
+        {"title": "UBESS Storage Cloud", "desc": "Storage O&M, Operation, Management Tool", "href": "/product/ubess", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/home-product-banner01.png"},
+        {"title": "Residential HEMS", "desc": "Creating smart scenarios for home energy", "href": "/product/hems", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/home-product-banner02.png"},
+        {"title": "C&I Storage Operation", "desc": "Worry-free custody, high return, fast payback, long life", "href": "/product/c-and-i", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/home-product-banner03.png"},
+        {"title": "UbOS IoT Platform", "desc": "Decentralized IoT fragmentation solution", "href": "/product/iot", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/home-product-banner05.png"},
+        {"title": "UBEVC Charging Piles", "desc": "Building a charging pile management and operation platform compatible with all brands", "href": "/solution/charging-pile", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/home-product-banner04.png"}
+     ]
+  },
+  "SolutionIndex": {
+     "title": "Solutions",
+     "subtitle": "Smart Application Solutions",
+     "desc": "UltimateBox provides complete IoT and business solutions for the following fields",
+     "heroTitle": "Create Smart Scenarios Together",
+     "items": [
+        {"title": "IoT Integration", "desc": "Solving core IoT fragmentation problems for partners", "href": "/solution/iot", "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/solution/image_solution_1.png"},
+        {"title": "City Double Carbon", "desc": "Docking building carbon emission data to provide decision basis for city carbon management", "href": "/solution/double-carbon", "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/solution/image_solution_2.png"},
+        {"title": "Smart Fire Platform", "desc": "Solving massive connections, ensuring every alarm is unobstructed", "href": "/solution/fire", "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/solution/image_solution_3.png"},
+        {"title": "Digital Twin", "desc": "Improving information communication rate through 3D visualization technology", "href": "/solution/digital-twin", "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/solution/image_solution_4.png"},
+        {"title": "Virtual Power Plant", "desc": "Providing demand response technology for the grid, effective smart scheduling", "href": "/solution/vpp", "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/solution/image_solution_5.png"},
+        {"title": "Charging Management", "desc": "Unified access to charging pile equipment of various brands", "href": "/solution/charging-pile", "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/solution/image_solution_7.png"},
+        {"title": "IOC Smart Park", "desc": "Empowering smart parks with IoT technology", "href": "/solution/ioc", "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/solution/image_solution_8.png"},
+        {"title": "SMB Retail Energy", "desc": "Effectively reducing store energy consumption for retail enterprises", "href": "/solution/smb", "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/solution/image_solution_9.png"},
+        {"title": "New Energy Control", "desc": "Building a nationwide centralized control center for wind and solar farms", "href": "/solution/control-center", "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/solution/image_solution_6.png"}
+     ]
+  },
+  "CaseIndex": {
+    "title": "Case Studies",
+    "desc": "UltimateBox focuses on excellent software, hardware and algorithms to build a cloud brain for energy assets.",
+    "subtitle": "Provide outstanding O&M and operation strategies to提升业务表现与竞争力",
+    "items": [
+       {"id": 1, "title": "Global Storage Cloud Platform", "desc": "Build O&M system from 0 to 1 for global C&I storage and utility-scale projects", "slug": "jinko", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x.png", "active": true},
+       {"id": 2, "title": "XJ C&I Management", "desc": "Grid storage cloud platform for O&M and operation optimization", "slug": "default", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x(1).png", "active": false},
+       {"id": 3, "title": "China Electric Equipment Institute", "desc": "Data asset mining and feature engineering on massive storage data", "slug": "default", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x(2).png", "active": false},
+       {"id": 4, "title": "Leiden Storage Cloud", "desc": "Microgrid solution for construction sites, optimizing diesel + storage cost", "slug": "default", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x(3).png", "active": false},
+       {"id": 5, "title": "Xingyuan Investment", "desc": "Storage cloud for investors covering invest-build-operate-finance", "slug": "default", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x(4).png", "active": false},
+       {"id": 6, "title": "Portable Storage Brand HEMS", "desc": "Smart home distribution for global residential storage business", "slug": "default", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x(5).png", "active": false},
+       {"id": 7, "title": "Home Appliance HEMS", "desc": "Household energy management for overseas market, power trading ready", "slug": "default", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x(6).png", "active": false},
+       {"id": 8, "title": "Simon BLE Lighting", "desc": "Decentralized lighting control via Bluetooth Mesh", "slug": "default", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x(7).png", "active": false},
+       {"id": 9, "title": "Real Estate IOC", "desc": "Smart distribution cabinet and O&M system for smart park", "slug": "default", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x(8).png", "active": false},
+       {"id": 10, "title": "Tongji University Smart Campus", "desc": "IoT platform and smart scenarios for a world-class campus", "slug": "tongji", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x(9).png", "active": true},
+       {"id": 11, "title": "Pudong Demand Response", "desc": "VPP demand response platform for precise energy management", "slug": "vpp", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x(10).png", "active": true},
+       {"id": 12, "title": "Honeywell SMB Energy Saving", "desc": "Retail energy saving through IoT and strategy toolkit", "slug": "default", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x(11).png", "active": false},
+       {"id": 13, "title": "Shanghai Test Center IOC", "desc": "Smart park for national lab with risk sensing and energy efficiency", "slug": "test-center", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x(12).png", "active": true},
+       {"id": 14, "title": "Donghao Lansheng IDC", "desc": "Smart data center management", "slug": "default", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x(13).png", "active": false},
+       {"id": 15, "title": "Baiyu Smart Uniform", "desc": "Smart trajectory via uniforms to enhance student safety", "slug": "default", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x(14).png", "active": false},
+       {"id": 16, "title": "City Fire Platform", "desc": "City-level fire platform with 500k+ device points", "slug": "ji-an-fire", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x(15).png", "active": true},
+       {"id": 17, "title": "Zero-Carbon Winter Olympics", "desc": "3D visualization for zero-carbon Winter Olympics", "slug": "winter-olympics", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x(16).png", "active": true},
+       {"id": 18, "title": "City Double Carbon Platform", "desc": "Carbon monitoring for 20k+ sqm buildings", "slug": "carbon", "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/caseDetail/carbon/image_browser_1.png", "active": true},
+       {"id": 19, "title": "Smart Island", "desc": "Future smart park pilot with 18+ device categories", "slug": "default", "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case/Image%402x(17).png", "active": false}
+    ]
+  },
+  "CaseDetail": {
+      "jinko": {
+          "Hero": {
+              "title": "Global storage O&M/operation platform for an energy group",
+              "desc": "Built an overseas-ready storage platform based on UBOS IoT, enabling rapid multi-country site onboarding, localized deployment, remote O&M, smart diagnosis and operation optimization.",
+              "year": "2022",
+              "tags": ["Storage cloud", "Global UI", "O&M", "Operation", "Device access"]
+          },
+          "Intro": {"title": "Project Background", "desc": "UBOS IoT as the foundation, focusing on O&M, operation optimization, customer connection, data asset management and supply-chain risk control."},
+          "Sections": [
+              {"title": "01 UBOS IoT Foundation", "items": [{"title": "Unified access", "desc": "Stable data source and unified access platform."}, {"title": "Multi-device collaboration", "desc": "Coordinated dispatch for PV, charging piles, diesel generator, etc."}], "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case-jinKo/small-banner-03.png"},
+              {"title": "02 Smart O&M Closed Loop", "items": [{"title": "Fast fault location", "desc": "Full lifecycle monitoring with risk models."}, {"title": "Alarm-workorder linkage", "desc": "Auto alarm triggers workorder and ownership assignment."}], "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case-jinKo/small-banner-04.png"},
+              {"title": "03 Operation Strategy Engine", "items": [{"title": "Real-time tariff access", "desc": "Generate optimal strategy dynamically."}, {"title": "Data-driven yield", "desc": "Detect abnormal yield and push optimization."}, {"title": "Strategy sharing", "desc": "Reuse good strategies across sites."}], "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case-jinKo/small-banner-05.png"},
+              {"title": "04 Customer Connection", "items": [{"title": "App / Mini program", "desc": "End users view status and revenue anytime."}, {"title": "Feedback loop", "desc": "Collect usage feedback to guide iteration."}], "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case-jinKo/small-banner-06.png"},
+              {"title": "05 Data Asset & Risk Control", "items": [{"title": "Data-driven product", "desc": "Global data supports quality optimization."}, {"title": "Compliant storage", "desc": "Cost-effective compliant storage scheme."}, {"title": "Agile expansion", "desc": "Native decoupled IoT architecture."}], "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case-jinKo/small-banner-07.png"},
+              {"title": "06 Expansion & Innovation", "items": [{"title": "PV-storage-diesel retrofit", "desc": "One-stop retrofit for hybrid sites."}, {"title": "Low-code platform", "desc": "Build custom modules quickly."}, {"title": "API test suite", "desc": "Automation for APIs."}, {"title": "Owner dashboard", "desc": "Dual-layer monitoring screen for owners."}], "img": "https://ultimatebox.oss-cn-shanghai.aliyuncs.com/public/ultimatebox-www/202506/case-jinKo/small-banner-08.png"}
+          ]
+      },
+      "ji-an-fire": {
+          "Hero": {"title": "City fire level-1 platform", "desc": "City-level fire platform with 267 key units and 300k+ points based on UbOS IoT.", "year": "2019", "tags": ["IoT", "UX/UI", "E-gov", "Protocol"]},
+          "Intro": {"title": "Project Background", "desc": "City IoT platform covering 21 device categories."},
+          "Sections": [
+              {"title": "01 City IoT Platform", "items": [{"title": "UbOS IoT", "desc": "Acts as middleware for business and devices."}, {"title": "Massive data & compute", "desc": "Edge + scalable design for stability."}, {"title": "Fire protocol library", "desc": "Protocols for 23 fire equipment categories."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/caseDetail/jiAnFire/image_introduce_2.png"},
+              {"title": "02 O&M Cost", "items": [{"title": "Device ledger", "desc": "Ledger per device."}, {"title": "Repair model", "desc": "Guide fault handling with models."}, {"title": "Third-party maintenance", "desc": "Social maintenance units join automatically."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/caseDetail/jiAnFire/image_introduce_3.jpg"},
+              {"title": "03 Fire Platform", "items": [{"title": "Level-1 platform", "desc": "City fire level-1 platform."}, {"title": "Level-2 & social", "desc": "District level-2 and key unit portals."}, {"title": "Command center", "desc": "Support fire-fighting operations."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/caseDetail/jiAnFire/image_introduce_4.png"},
+              {"title": "04 Scenario-based Sensing", "items": [{"title": "Nine-small scenes", "desc": "Rapid deployment city-wide."}, {"title": "Scene collaboration", "desc": "Cross-brand task orchestration."}, {"title": "AI algorithms", "desc": "Video aggregation and 3rd-party vision."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/caseDetail/jiAnFire/image_introduce_5.jpg"}
+          ]
+      },
+      "tongji": {
+          "Hero": {"title": "Smart Building for Tongji University", "desc": "IoT + architecture expertise to build measurable smart building ROI covering safety, operation, energy and experience.", "year": "2022", "tags": ["UX/UI", "IoT", "Smart campus", "Smart building"]},
+          "Intro": {"title": "Project Background", "desc": "Unified access and rule engine for cross-brand devices, data-driven panels for safety, operation and energy."},
+          "Sections": [
+              {"title": "01 Interface Design", "items": [{"title": "Panoramic screens", "desc": "Multi-screen views for safety/energy/operations."}, {"title": "High-density layout", "desc": "Rolling galleries balance info density and readability."}, {"title": "Multi-scenario", "desc": "Views for classrooms, labs, offices."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/caseDetail/tongji/image_browser_1.png"},
+              {"title": "02 Cross-brand Rule Engine", "items": [{"title": "Unified access", "desc": "Standardized data models for different brands."}, {"title": "Rule orchestration", "desc": "Cross-brand linkage under one rule engine."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/caseDetail/tongji/image_chart.png"},
+              {"title": "03 Integrated Deployment", "items": [{"title": "Soft/Hard decoupling", "desc": "Module access + scene templates reduce rollout complexity."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/caseDetail/tongji/image_device.png"},
+              {"title": "04 Data-driven Management", "items": [{"title": "Visualized metrics", "desc": "Charts consolidate energy, safety and utilization."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/caseDetail/tongji/image_headline.png"}
+          ]
+      },
+      "vpp": {
+          "Hero": {"title": "VPP demand response platform", "desc": "Full-stack VPP for Pudong power utility under protocol 1867 with dispatch, KPI, subsidy and prediction.", "year": "2018", "tags": ["IoT", "Protocol", "Energy", "Iteration"]},
+          "Intro": {"title": "Project Background", "desc": "Management, user and O&M ends for publishing, executing and settling demand response with smart scheduling."},
+          "Sections": [
+              {"title": "01 VPP", "items": [{"title": "Demand-side management", "desc": "Incentives to shave peaks."}, {"title": "Resource optimization", "desc": "Data + strategy engine for seasonal/time gaps."}, {"title": "Grid pressure relief", "desc": "Peak/valley dispatch."}, {"title": "Real-time monitoring", "desc": "Transparent dashboards."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/caseDetail/vpp/image_graphic.png"},
+              {"title": "02 Demand-side Management", "items": [{"title": "Management end", "desc": "Publish/monitor, call backup, view result."}, {"title": "User end", "desc": "Participate, execute, settle."}, {"title": "O&M end", "desc": "Manage users/configs."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/caseDetail/vpp/image_introduce_1.png"},
+              {"title": "03 Resource Optimization", "items": [{"title": "Strategic invitation", "desc": "Baseline + multiple schemes."}, {"title": "Dynamic fill", "desc": "Call best-fit users when gap appears."}, {"title": "Peak/valley dispatch", "desc": "Shave peaks, fill valleys."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/caseDetail/vpp/image_introduce_3.png"},
+              {"title": "04 Monitoring", "items": [{"title": "Ops cockpit", "desc": "Multi-dimensional metrics and warnings."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/caseDetail/vpp/image_dashboard.png"}
+          ]
+      },
+      "test-center": {
+          "Hero": {"title": "Smart park for national lab", "desc": "IoT + IOC for Shanghai Test Center with quantifiable safety & energy indicators and sensing network for real-time feedback.", "year": "2021", "tags": ["IoT", "Digital twin", "IOC", "Iteration"]},
+          "Intro": {"title": "Project Background", "desc": "Indicator system + 3D visualization to enable risk prediction, energy optimization and park-level O&M uplift."},
+          "Sections": [
+              {"title": "01 3D Visualization", "items": [{"title": "Immersive situational view", "desc": "3D screen shows key scenes and risks."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/videos/pc/testCenter/video_screen_1.mp4"},
+              {"title": "02 Indicators", "items": [{"title": "Multi-dimensional metrics", "desc": "Safety, energy and O&M indicators for monitoring and decisions."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/caseDetail/testCenter/image_second_introduce_1.png"},
+              {"title": "03 Smart Workorders", "items": [{"title": "Closed loop", "desc": "Link alarms and ledgers to generate and track workorders."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/caseDetail/testCenter/image_third_introduce_1.png"}
+          ]
+      },
+      "winter-olympics": {
+          "Hero": {"title": "3D visualization for Zero-carbon Winter Olympics", "desc": "Connect multiple renewable plants to present energy flow and dispatch strategy for 2022 Winter Olympics.", "year": "2022", "tags": ["UX/UI", "Visualization", "Digital twin"]},
+          "Intro": {"title": "Project Background", "desc": "Multi-screen visualization and digital twin for green dispatch during the event."},
+          "Sections": [
+              {"title": "01 Interface Design", "items": [{"title": "Large-screen visualization", "desc": "Continuous rolling display for renewable dispatch and venue data."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/caseDetail/winterOlympics/image_browser_1.png"},
+              {"title": "02 Digital Twin", "items": [{"title": "Dynamic energy sandbox", "desc": "Video + 3D model showing real-time energy flow."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/videos/pc/caseDetail/winterOlympics/video_screen_1.mp4"}
+          ]
+      },
+      "carbon": {
+          "Hero": {"title": "City dual-carbon platform", "desc": "City carbon monitoring with CIM visualization and video-stream-based model loading for better performance.", "year": "2021", "tags": ["IoT", "Digital twin", "Dual carbon", "Iteration"]},
+          "Intro": {"title": "Project Background", "desc": "Panoramic carbon map with CIM and visualization to improve communication and decisions."},
+          "Sections": [
+              {"title": "01 City-level CIM", "items": [{"title": "3D city base", "desc": "Unified loading/rendering for buildings, roads, GIS and 3D models."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/videos/pc/caseDetail/carbon/video_screen_1.mp4"},
+              {"title": "02 Better Communication", "items": [{"title": "Video-stream visualization", "desc": "Handle massive models with smooth rendering."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/videos/pc/caseDetail/carbon/video_screen_2.mp4"},
+              {"title": "03 Carbon Indicators", "items": [{"title": "Indicator-based supervision", "desc": "City-level indicators for carbon, energy and device status."}], "img": "https://highlands.oss-cn-shanghai.aliyuncs.com/prod/ultimatebox/images/pc/caseDetail/carbon/image_browser_1.png"}
+          ]
+      }
+  }
+  }
+}
